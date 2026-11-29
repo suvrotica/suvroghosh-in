@@ -14288,6 +14288,36 @@
       "sourceHash": "2dd1a2c43c0fe22a0dfe84b00d0f0e2e38bc4909fa1a8c57512fa879b35eb9ae",
       "width": 1200
     },
+    "static/images/visualizations/the-golden-angle-chamber/poster.png": {
+      "format": "PNG",
+      "height": 630,
+      "lossless": true,
+      "optimized": false,
+      "optimizerVersion": "2026-07-18.1",
+      "originalHeight": 630,
+      "originalWidth": 1200,
+      "outputBytes": 349848,
+      "outputHash": "e3dd711130ac45e7aebb771dc6543771f98fdd62f070eb6802e0c6751345530c",
+      "resized": false,
+      "sourceBytes": 349848,
+      "sourceHash": "e3dd711130ac45e7aebb771dc6543771f98fdd62f070eb6802e0c6751345530c",
+      "width": 1200
+    },
+    "static/images/visualizations/the-golden-angle-chamber/social.png": {
+      "format": "PNG",
+      "height": 630,
+      "lossless": true,
+      "optimized": false,
+      "optimizerVersion": "2026-07-18.1",
+      "originalHeight": 630,
+      "originalWidth": 1200,
+      "outputBytes": 378790,
+      "outputHash": "787ebaf9200b2ef9f6f790084f334fbf5486a07aab52781d1033e0f58ecd44a1",
+      "resized": false,
+      "sourceBytes": 378790,
+      "sourceHash": "787ebaf9200b2ef9f6f790084f334fbf5486a07aab52781d1033e0f58ecd44a1",
+      "width": 1200
+    },
     "static/images/visualizations/the-little-city-of-wonders/poster.png": {
       "format": "PNG",
       "height": 900,

@@ -6355,6 +6355,20 @@ export const mediaGallery: Record<MediaGalleryTab, MediaGalleryAsset[]> = {
 			"height": 630
 		},
 		{
+			"name": "visualizations/the-golden-angle-chamber/poster.png",
+			"src": "/images/visualizations/the-golden-angle-chamber/poster.png",
+			"bytes": 349848,
+			"width": 1200,
+			"height": 630
+		},
+		{
+			"name": "visualizations/the-golden-angle-chamber/social.png",
+			"src": "/images/visualizations/the-golden-angle-chamber/social.png",
+			"bytes": 378790,
+			"width": 1200,
+			"height": 630
+		},
+		{
 			"name": "visualizations/the-little-city-of-wonders/poster.png",
 			"src": "/images/visualizations/the-little-city-of-wonders/poster.png",
 			"bytes": 402422,

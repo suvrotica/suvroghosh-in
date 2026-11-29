@@ -82,7 +82,8 @@
 			visualizationSummaries['the-room-that-remembers-every-clap'].subjects,
 		'color-field-painting-color-edges-and-space':
 			visualizationSummaries['color-field-painting-color-edges-and-space'].subjects,
-		'the-vortex-street-chamber': visualizationSummaries['the-vortex-street-chamber'].subjects
+		'the-vortex-street-chamber': visualizationSummaries['the-vortex-street-chamber'].subjects,
+		'the-golden-angle-chamber': visualizationSummaries['the-golden-angle-chamber'].subjects
 	};
 	const subjects = [
 		'All',

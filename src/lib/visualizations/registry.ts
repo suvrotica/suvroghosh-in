@@ -641,6 +641,18 @@ export const visualizationSummaries = {
 			'Computed Vortex Street Chamber instrument comparing a periodic Re = 180 Kármán vortex street in cyan and amber dye streaks alongside a pressure-projection-off run with tracer pile-up at the cylinder nose and a live wake-probe oscillogram.',
 		href: '/blog/visualizations/the-vortex-street-chamber',
 		status: 'published'
+	},
+	'the-golden-angle-chamber': {
+		id: 'the-golden-angle-chamber',
+		title: 'The Golden Angle Chamber: Why Sunflowers Count in Fibonacci',
+		description:
+			'Sweep the divergence angle around 137.508° to watch bounded Voronoi seed packing lock into Fibonacci spirals or collapse into rational spoke gaps.',
+		subjects: ['Biology', 'Mathematics', 'Scientific Computing', 'Generative Art'],
+		poster: '/images/visualizations/the-golden-angle-chamber/social.png',
+		posterAlt:
+			'Golden Angle Chamber visualization of 377 Vogel phyllotaxis primordia at 137.508 degrees showing uniform bounded Voronoi territories and interlocking amber and teal Fibonacci contact spirals.',
+		href: '/blog/visualizations/the-golden-angle-chamber',
+		status: 'published'
 	}
 } satisfies Record<string, VisualizationSummary>;
 

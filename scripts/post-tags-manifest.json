@@ -18242,6 +18242,37 @@
 			],
 			"generatorVersion": "2026-07-22.1",
 			"dateModified": "2026-11-29"
+		},
+		"src/lib/posts/the-golden-angle-chamber.md": {
+			"bodyHash": "ab81f1ae08f89e54cd16bcc0eff0927deddb3a0f1273522b0ba2535a5231d0e8",
+			"hashVersion": 2,
+			"revisionHash": "02269703f85904a625c1792c8a50913fbf45cfc0a84b0bf771c44a33cc1d07fd",
+			"generatedTags": [
+				"phyllotaxis",
+				"golden angle",
+				"Fibonacci sequence",
+				"continued fractions",
+				"Voronoi tessellation",
+				"Lucas numbers",
+				"mathematical biology",
+				"computational geometry",
+				"generative art",
+				"interactive simulation"
+			],
+			"pinnedTags": [
+				"phyllotaxis",
+				"golden angle",
+				"Fibonacci sequence",
+				"continued fractions",
+				"Voronoi tessellation",
+				"Lucas numbers",
+				"mathematical biology",
+				"computational geometry",
+				"generative art",
+				"interactive simulation"
+			],
+			"generatorVersion": "2026-07-22.1",
+			"dateModified": "2026-11-29"
 		}
 	},
 	"maxTags": 10

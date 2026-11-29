@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:19:29.294718+00:00",
+  "generatedAt": "2026-11-29T11:25:55.386095+00:00",
   "posts": {
     "2027-a-promising-start": {
       "generatedAt": "2026-11-28T06:06:44.209252+00:00",
@@ -13683,6 +13683,29 @@
         "Clay",
         "Familiar",
         "Ritual"
+      ],
+      "wordCount": 130
+    },
+    "the-golden-angle-chamber": {
+      "generatedAt": "2026-11-29T11:25:50.836083+00:00",
+      "generatorVersion": "2026-07-13.1",
+      "output": "static/wordcloud/the-golden-angle-chamber.svg",
+      "source": "src/lib/posts/the-golden-angle-chamber.md",
+      "sourceHash": "7d9bbfc6b907f4e35949165b00b6ee8b9424ba94d5ae81f998b8cf17c1eda974",
+      "sourceModified": "2026-11-29T11:11:15.725928+00:00",
+      "topWords": [
+        "Angle",
+        "Area",
+        "Seed",
+        "Min",
+        "Radial",
+        "Fibonacci",
+        "Voronoi",
+        "Parastichy",
+        "Circ",
+        "Golden",
+        "Packing",
+        "Spectrum"
       ],
       "wordCount": 130
     },
