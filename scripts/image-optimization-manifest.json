@@ -14378,6 +14378,36 @@
       "sourceHash": "878ad4001c6c803b2e1ee1e8536876e86d67adfb0ebe8021840b9d87bff6b76a",
       "width": 1200
     },
+    "static/images/visualizations/the-vortex-street-chamber/poster.png": {
+      "format": "PNG",
+      "height": 630,
+      "lossless": true,
+      "optimized": true,
+      "optimizerVersion": "2026-07-18.1",
+      "originalHeight": 630,
+      "originalWidth": 1200,
+      "outputBytes": 374782,
+      "outputHash": "51b05e72af65569815b4b4892238f5a07427fe620b410cbcf03acdf98c8806c9",
+      "resized": false,
+      "sourceBytes": 601114,
+      "sourceHash": "f37268d13482376490b99c6cfa3054686c5d01be48e211f05fb74058e81d0e99",
+      "width": 1200
+    },
+    "static/images/visualizations/the-vortex-street-chamber/social.png": {
+      "format": "PNG",
+      "height": 630,
+      "lossless": true,
+      "optimized": true,
+      "optimizerVersion": "2026-07-18.1",
+      "originalHeight": 630,
+      "originalWidth": 1200,
+      "outputBytes": 374782,
+      "outputHash": "51b05e72af65569815b4b4892238f5a07427fe620b410cbcf03acdf98c8806c9",
+      "resized": false,
+      "sourceBytes": 601114,
+      "sourceHash": "f37268d13482376490b99c6cfa3054686c5d01be48e211f05fb74058e81d0e99",
+      "width": 1200
+    },
     "static/images/visualizations/through-a-different-glass/calibration.png": {
       "format": "PNG",
       "height": 1000,

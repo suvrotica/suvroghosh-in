@@ -629,6 +629,18 @@ export const visualizationSummaries = {
 			'A non-figurative Color Field painting on warm unbleached cotton-duck canvas showing softly feathered horizontal areas of charcoal umber, Venetian maroon, and pale gold haze layered with translucent glazes.',
 		href: '/blog/visualizations/color-field-painting-color-edges-and-space',
 		status: 'published'
+	},
+	'the-vortex-street-chamber': {
+		id: 'the-vortex-street-chamber',
+		title: 'The Vortex Street Chamber',
+		description:
+			'Explore why a smooth stream breaks into alternating Kármán vortices behind a stone, and what breaks when you switch off incompressibility.',
+		subjects: ['Physics', 'Mathematics', 'Scientific Computing'],
+		poster: '/images/visualizations/the-vortex-street-chamber/social.png',
+		posterAlt:
+			'Computed Vortex Street Chamber instrument comparing a periodic Re = 180 Kármán vortex street in cyan and amber dye streaks alongside a pressure-projection-off run with tracer pile-up at the cylinder nose and a live wake-probe oscillogram.',
+		href: '/blog/visualizations/the-vortex-street-chamber',
+		status: 'published'
 	}
 } satisfies Record<string, VisualizationSummary>;
 

@@ -2004,3 +2004,99 @@ test('Color Field Studio and its companion essay follow the published studio, as
 		/document\.documentElement\.(?:classList|setAttribute|style|dataset\s*=)/
 	);
 });
+
+test('The Vortex Street Chamber follows the published exhibit, staggered MAC solver, and determinism contract', () => {
+	const slug = 'the-vortex-street-chamber';
+	const post = read('src', 'lib', 'posts', `${slug}.md`);
+	const registry = read('src', 'lib', 'visualizations', 'registry.ts');
+	const landing = read(
+		'src',
+		'lib',
+		'components',
+		'visualizations',
+		'VisualizationsLanding.svelte'
+	);
+	const instrument = read(
+		'src',
+		'lib',
+		'components',
+		'visualizations',
+		slug,
+		'VortexStreetInstrument.svelte'
+	);
+	const app = read('src', 'lib', 'components', 'visualizations', slug, 'VortexStreetApp.svelte');
+
+	assert.match(post, /title: "The Vortex Street Chamber"/);
+	assert.match(post, /date: "2026-11-29"/);
+	assert.match(post, /dateModified: "2026-11-29"/);
+	assert.match(post, /category: "Visualizations"/);
+	assert.match(post, /published: true/);
+	assert.match(post, /interactiveFirst: true/);
+	assert.match(post, /immersiveLead: true/);
+	assert.match(post, /mediaReviewed: true/);
+	assert.match(
+		post,
+		/thumbnail: "\/images\/visualizations\/the-vortex-street-chamber\/social\.png"/
+	);
+	assert.match(post, /<VortexStreetInstrument \/>/);
+	assert.match(post, /<TTS \/>/);
+
+	assert.match(registry, /'the-vortex-street-chamber':\s*\{/);
+	assert.match(registry, /href: '\/blog\/visualizations\/the-vortex-street-chamber'/);
+	assert.match(
+		registry,
+		/poster: '\/images\/visualizations\/the-vortex-street-chamber\/social\.png'/
+	);
+	assert.doesNotMatch(registry, /import\('\.\/the-vortex-street-chamber/);
+	assert.match(
+		landing,
+		/'the-vortex-street-chamber':\s*\n?\s*visualizationSummaries\['the-vortex-street-chamber'\]\.subjects/
+	);
+
+	// Solver purity: zero svelte imports, zero Math.random(), no schema.ts
+	const modelDir = path.join(root, 'src', 'lib', 'visualizations', slug);
+	assert.equal(fs.existsSync(path.join(modelDir, 'schema.ts')), false);
+	for (const file of [
+		'types.ts',
+		'prng.ts',
+		'obstacles.ts',
+		'presets.ts',
+		'solver.ts',
+		'diagnostics.ts',
+		'render.ts'
+	]) {
+		const src = read('src', 'lib', 'visualizations', slug, file);
+		assert.doesNotMatch(src, /from ['"]svelte/, `${file} must not import svelte`);
+		assert.doesNotMatch(src, /Math\.random\s*\(/, `${file} must remain deterministic`);
+	}
+
+	// SSR shell discoverability, fallback, reduced motion, lifecycle & scoping invariants
+	assert.match(instrument, /resolve\('\/resume'\)/);
+	assert.match(instrument, /Published <time datetime="2026-11-29">/);
+	assert.match(instrument, /Updated <time datetime="2026-11-29">/);
+	assert.match(instrument, /data-tts-exclude/);
+	assert.match(instrument, /not-prose/);
+	assert.match(instrument, /import\('\.\/VortexStreetApp\.svelte'\)/);
+	assert.match(app, /prefers-reduced-motion: reduce/);
+	assert.match(app, /IntersectionObserver/);
+	assert.match(app, /visibilitychange/);
+	assert.doesNotMatch(
+		app,
+		/document\.documentElement\.(?:classList|setAttribute|style|dataset\s*=)/
+	);
+
+	// Asset budgets: 1200x630 truecolor PNG strictly under 750 KiB
+	const socialFile = path.join(root, 'static', 'images', 'visualizations', slug, 'social.png');
+	const posterFile = path.join(root, 'static', 'images', 'visualizations', slug, 'poster.png');
+	const pngDimensions = (file) => {
+		const header = fs.readFileSync(file).subarray(0, 24);
+		assert.deepEqual(Array.from(header.subarray(0, 8)), [137, 80, 78, 71, 13, 10, 26, 10]);
+		return { width: header.readUInt32BE(16), height: header.readUInt32BE(20) };
+	};
+	assert.ok(fs.existsSync(socialFile));
+	assert.ok(fs.existsSync(posterFile));
+	assert.deepEqual(pngDimensions(socialFile), { width: 1200, height: 630 });
+	assert.deepEqual(pngDimensions(posterFile), { width: 1200, height: 630 });
+	assert.ok(fs.statSync(socialFile).size < 750 * 1024, 'social.png exceeds 750 KiB');
+	assert.ok(fs.statSync(posterFile).size < 750 * 1024, 'poster.png exceeds 750 KiB');
+});

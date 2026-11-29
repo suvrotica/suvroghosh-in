@@ -6397,6 +6397,20 @@ export const mediaGallery: Record<MediaGalleryTab, MediaGalleryAsset[]> = {
 			"height": 630
 		},
 		{
+			"name": "visualizations/the-vortex-street-chamber/poster.png",
+			"src": "/images/visualizations/the-vortex-street-chamber/poster.png",
+			"bytes": 374782,
+			"width": 1200,
+			"height": 630
+		},
+		{
+			"name": "visualizations/the-vortex-street-chamber/social.png",
+			"src": "/images/visualizations/the-vortex-street-chamber/social.png",
+			"bytes": 374782,
+			"width": 1200,
+			"height": 630
+		},
+		{
 			"name": "visualizations/through-a-different-glass/calibration.png",
 			"src": "/images/visualizations/through-a-different-glass/calibration.png",
 			"bytes": 107868,

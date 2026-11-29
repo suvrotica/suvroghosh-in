@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T06:06:45.184128+00:00",
+  "generatedAt": "2026-11-29T05:19:29.294718+00:00",
   "posts": {
     "2027-a-promising-start": {
       "generatedAt": "2026-11-28T06:06:44.209252+00:00",
@@ -16926,6 +16926,29 @@
         "Screaming",
         "Head",
         "Write"
+      ],
+      "wordCount": 130
+    },
+    "the-vortex-street-chamber": {
+      "generatedAt": "2026-11-29T05:19:29.202182+00:00",
+      "generatorVersion": "2026-07-13.1",
+      "output": "static/wordcloud/the-vortex-street-chamber.svg",
+      "source": "src/lib/posts/the-vortex-street-chamber.md",
+      "sourceHash": "af384dcf953de631d54aa67416dc30d6e3a8b60ec95e6e9f8081fe6d66fae14e",
+      "sourceModified": "2026-11-29T05:19:17.587138+00:00",
+      "topWords": [
+        "Mathbf",
+        "Nabla",
+        "Pressure",
+        "Wake",
+        "Vortex",
+        "Cdot",
+        "Stone",
+        "Fluid",
+        "Advection",
+        "Approx",
+        "Projection",
+        "Shedding"
       ],
       "wordCount": 130
     },

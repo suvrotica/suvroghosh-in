@@ -18211,6 +18211,37 @@
 				"2027"
 			],
 			"generatorVersion": "2026-07-22.1"
+		},
+		"src/lib/posts/the-vortex-street-chamber.md": {
+			"bodyHash": "59cf53997515f8dea2f71d0812832f9f7060370dedeb1b7308ce29cab71ea1fd",
+			"hashVersion": 2,
+			"revisionHash": "4073c637a327d9ec9da9a56e70a44e708956c8f2531c610b8e6565faec6180ca",
+			"generatedTags": [
+				"fluid dynamics",
+				"Navier-Stokes",
+				"Kármán vortex street",
+				"vorticity",
+				"Reynolds number",
+				"Strouhal number",
+				"incompressibility",
+				"Helmholtz-Hodge projection",
+				"scientific computing",
+				"interactive simulation"
+			],
+			"pinnedTags": [
+				"fluid dynamics",
+				"Navier-Stokes",
+				"Kármán vortex street",
+				"vorticity",
+				"Reynolds number",
+				"Strouhal number",
+				"incompressibility",
+				"Helmholtz-Hodge projection",
+				"scientific computing",
+				"interactive simulation"
+			],
+			"generatorVersion": "2026-07-22.1",
+			"dateModified": "2026-11-29"
 		}
 	},
 	"maxTags": 10
