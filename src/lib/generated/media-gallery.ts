@@ -4465,6 +4465,13 @@ export const mediaGallery: Record<MediaGalleryTab, MediaGalleryAsset[]> = {
 			"height": 576
 		},
 		{
+			"name": "money-anxiety.jpg",
+			"src": "/images/money-anxiety.jpg",
+			"bytes": 70693,
+			"width": 715,
+			"height": 1024
+		},
+		{
 			"name": "monsoon-monotony-malignant-prostate-providence.jpg",
 			"src": "/images/monsoon-monotony-malignant-prostate-providence.jpg",
 			"bytes": 387552,

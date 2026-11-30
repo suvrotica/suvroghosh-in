@@ -18273,6 +18273,36 @@
 			],
 			"generatorVersion": "2026-07-22.1",
 			"dateModified": "2026-11-29"
+		},
+		"src/lib/posts/money-anxiety.md": {
+			"bodyHash": "81c3c57b2d9c3a2b998189c02e306e2d28da9a90a524bddfb06235795aee4527",
+			"hashVersion": 2,
+			"revisionHash": "edd901f502af8f004a535343628da1582093cf8bc87ea4bb435fe3c55b53c3db",
+			"generatedTags": [
+				"Money",
+				"Anxiety",
+				"Bengali",
+				"Christmas",
+				"Mania",
+				"Depression",
+				"SuvroGhosh",
+				"Calcutta",
+				"Kolkata",
+				"Economics"
+			],
+			"pinnedTags": [
+				"Money",
+				"Anxiety",
+				"Bengali",
+				"Christmas",
+				"Mania",
+				"Depression",
+				"SuvroGhosh",
+				"Calcutta",
+				"Kolkata",
+				"Economics"
+			],
+			"generatorVersion": "2026-07-22.1"
 		}
 	},
 	"maxTags": 10

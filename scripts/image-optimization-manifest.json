@@ -10148,6 +10148,22 @@
       "sourceHash": "ee83cf5f9cc0f1e066845a98f4f35990a1987d68534532bde75e4e4751a9f731",
       "width": 1024
     },
+    "static/images/money-anxiety.jpg": {
+      "format": "JPEG",
+      "height": 1024,
+      "optimized": true,
+      "optimizerVersion": "2026-07-18.1",
+      "originalHeight": 1024,
+      "originalWidth": 715,
+      "outputBytes": 70693,
+      "outputHash": "e99d9850f6927457b2930330da3f11250234ebf90a442ac095c326408d6aef9d",
+      "psnrDb": 38.51,
+      "quality": 76,
+      "resized": false,
+      "sourceBytes": 98834,
+      "sourceHash": "da7cf92493541d2c8464019410947dea1268b2e745963ee55d58df5fa7849a12",
+      "width": 715
+    },
     "static/images/monsoon-monotony-malignant-prostate-providence.jpg": {
       "format": "JPEG",
       "height": 1440,
