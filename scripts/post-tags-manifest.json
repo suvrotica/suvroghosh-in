@@ -18303,6 +18303,36 @@
 				"Economics"
 			],
 			"generatorVersion": "2026-07-22.1"
+		},
+		"src/lib/posts/the-staircase-was-never-built.md": {
+			"bodyHash": "efca3e46d7e2878746d74b78a70d823726dc92ada29a68402bc6248807305850",
+			"hashVersion": 2,
+			"revisionHash": "a9ccc1f86f07193850ba1955485adc624d4e7fd3207579c04e590b39cd8eddd5",
+			"generatedTags": [
+				"Calcutta",
+				"Kolkata",
+				"suvroghosh",
+				"Ambition",
+				"Middle Age",
+				"Class",
+				"Shadow",
+				"Time",
+				"Bengal",
+				"Existence"
+			],
+			"pinnedTags": [
+				"Calcutta",
+				"Kolkata",
+				"suvroghosh",
+				"Ambition",
+				"Middle Age",
+				"Class",
+				"Shadow",
+				"Time",
+				"Bengal",
+				"Existence"
+			],
+			"generatorVersion": "2026-07-22.1"
 		}
 	},
 	"maxTags": 10

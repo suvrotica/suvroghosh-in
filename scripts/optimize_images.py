@@ -26,7 +26,7 @@ MEDIA_DIRECTORIES = (
 )
 MANIFEST_PATH = ROOT / "scripts" / "image-optimization-manifest.json"
 OPTIMIZER_VERSION = "2026-07-18.1"
-SUPPORTED_EXTENSIONS = {".avif", ".jpg", ".jpeg", ".png", ".svg", ".webp"}
+SUPPORTED_EXTENSIONS = {".avif", ".gif", ".jpg", ".jpeg", ".png", ".svg", ".webp"}
 JPEG_QUALITY_STEPS = (76, 78, 80, 82, 84, 86)
 MIN_PSNR_DB = 36.0
 MAX_DIMENSION = 1920

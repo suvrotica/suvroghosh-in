@@ -4983,6 +4983,13 @@ export const mediaGallery: Record<MediaGalleryTab, MediaGalleryAsset[]> = {
 			"height": 1024
 		},
 		{
+			"name": "the-staircase-was-never-built.gif",
+			"src": "/images/the-staircase-was-never-built.gif",
+			"bytes": 559313,
+			"width": 480,
+			"height": 270
+		},
+		{
 			"name": "the-tenth-limb.jpg",
 			"src": "/images/the-tenth-limb.jpg",
 			"bytes": 91258,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:03:06.815668+00:00",
+  "generatedAt": "2026-12-01T06:40:05.510736+00:00",
   "posts": {
     "2027-a-promising-start": {
       "generatedAt": "2026-11-28T06:06:44.209252+00:00",
@@ -16190,6 +16190,29 @@
         "Diabetes",
         "Isn",
         "Let"
+      ],
+      "wordCount": 130
+    },
+    "the-staircase-was-never-built": {
+      "generatedAt": "2026-12-01T06:40:03.489353+00:00",
+      "generatorVersion": "2026-07-13.1",
+      "output": "static/wordcloud/the-staircase-was-never-built.svg",
+      "source": "src/lib/posts/the-staircase-was-never-built.md",
+      "sourceHash": "a5addf6b2ff4bee02e08fbb54447ff783b534421b449b48e43e391f07ab7fad4",
+      "sourceModified": "2026-12-01T06:38:30.170635+00:00",
+      "topWords": [
+        "Boy",
+        "Staircase",
+        "Room",
+        "Part",
+        "Man",
+        "Bus",
+        "Always",
+        "Penumbra",
+        "Never",
+        "Wall",
+        "Books",
+        "Wrong"
       ],
       "wordCount": 130
     },

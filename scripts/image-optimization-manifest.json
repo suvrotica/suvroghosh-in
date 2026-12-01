@@ -11307,6 +11307,17 @@
       "sourceHash": "9ccee419ef5a018d77b3f2d8633825dc97c725a58bc72a3db427d34603ba4a59",
       "width": 1536
     },
+    "static/images/the-staircase-was-never-built.gif": {
+      "format": "GIF",
+      "height": 270,
+      "optimizerVersion": "2026-07-18.1",
+      "outputBytes": 559313,
+      "outputHash": "7332922847cf4a1318394444c375266e333a841cbd1fe92101eaf838200ba5b0",
+      "reason": "animated image retained",
+      "sourceBytes": 559313,
+      "sourceHash": "7332922847cf4a1318394444c375266e333a841cbd1fe92101eaf838200ba5b0",
+      "width": 480
+    },
     "static/images/the-tenth-limb.jpg": {
       "format": "JPEG",
       "height": 576,
