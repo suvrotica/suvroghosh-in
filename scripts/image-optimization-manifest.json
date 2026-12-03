@@ -9022,6 +9022,22 @@
       "sourceHash": "dba4d6a676efe2c67011586de93aaaf729fed5da878ed6251800b12115aba7ed",
       "width": 1312
     },
+    "static/images/eisenhower-matrix-under-employed-mood-disordered-ai-age.jpg": {
+      "format": "JPEG",
+      "height": 720,
+      "optimized": true,
+      "optimizerVersion": "2026-07-18.1",
+      "originalHeight": 720,
+      "originalWidth": 1280,
+      "outputBytes": 164583,
+      "outputHash": "ffda325193017771c337f344ac7cfa47b938fa7f22c93b2f0f82e4df40433a4a",
+      "psnrDb": 44.84,
+      "quality": 76,
+      "resized": false,
+      "sourceBytes": 167876,
+      "sourceHash": "cf1293e173716020c1b071e2393b425ae734fd6451d2814e05986ef675e28e41",
+      "width": 1280
+    },
     "static/images/entropy-and-the-thermodynamics-of-lonely-bastards.png": {
       "format": "PNG",
       "height": 1239,

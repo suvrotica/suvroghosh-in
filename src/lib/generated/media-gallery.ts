@@ -3513,6 +3513,13 @@ export const mediaGallery: Record<MediaGalleryTab, MediaGalleryAsset[]> = {
 			"height": 736
 		},
 		{
+			"name": "eisenhower-matrix-under-employed-mood-disordered-ai-age.jpg",
+			"src": "/images/eisenhower-matrix-under-employed-mood-disordered-ai-age.jpg",
+			"bytes": 164583,
+			"width": 1280,
+			"height": 720
+		},
+		{
 			"name": "entropy-and-the-thermodynamics-of-lonely-bastards.png",
 			"src": "/images/entropy-and-the-thermodynamics-of-lonely-bastards.png",
 			"bytes": 3087786,
