@@ -70,6 +70,8 @@ describe('special-route exclusions', () => {
 		'/tools/pointillism-studio',
 		'/tools/drip-painting-studio',
 		'/tools/color-field-studio',
+		'/tools/knowledge-graph',
+		'/tools/knowledge-graph/embed',
 		'/blog/games',
 		'/blog/games/calcutta-footpath-simulator-ekdom-side-diye-jaan',
 		'/blog/visualizations/monte-carlo',

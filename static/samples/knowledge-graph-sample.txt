@@ -1,0 +1,21 @@
+# Open-Source Knowledge Graphs, Local-First Software, and Browser Computing
+
+## The Origins of Connected Knowledge
+In 1945, Vannevar Bush described the Memex in The Atlantic, imagining associative trails that link personal notes into a navigable web of ideas. Four decades later, Tim Berners-Lee invented the World Wide Web at CERN in Geneva and later proposed the Semantic Web so machines could interpret explicit relationships between concepts. Standards such as RDF, OWL, and SPARQL shaped early semantic knowledge graphs across libraries, biomedical archives, and enterprise search engines.
+
+In parallel, cognitive scientist Ross Quillian built semantic networks to model how human memory retrieves connected concepts. Later, Google introduced the Google Knowledge Graph to ground web queries in typed entities rather than isolated strings. A knowledge graph organizes people, organizations, technologies, locations, events, and domain concepts as nodes connected by directed, evidence-backed relationships.
+
+## SelfGraph and Temporal Graph Memory
+Modern research tools increasingly require structured memory that evolves cleanly over time. HydraDB develops a high-performance graph database designed for AI systems, and the HydraDB team released SelfGraph as an open-source SDK in Python and TypeScript. SelfGraph unifies graph modeling across Neo4j, Memgraph, FalkorDB, Kuzu, and HydraDB behind one typed interface.
+
+Rather than overwriting history when facts change, SelfGraph versions every relation so older facts retire cleanly while preserving historical queries. Every extracted entity and relationship links back to verbatim evidence quotes, chunk identifiers, and character offsets inside the source document.
+
+## Deterministic Entity Resolution Without Paid APIs
+Many knowledge graph pipelines rely on cloud Large Language Model (LLM) APIs, which introduce subscription costs, rate limits, and privacy concerns when users upload private research notes. SelfGraph deliberately supports tiered deterministic execution: overlapping document chunking, canonical entity ID derivation, and DefaultResolver entity resolution run without any paid API calls.
+
+Canonical ID derivation strips organizational suffixes such as Inc., Corp., and LLC while preserving technical symbols like C++ and C#. Meanwhile, DefaultResolver combines alias matching, Jaro-Winkler string similarity, and token Jaccard overlap with a strict distinctNames guard so similar but distinct labels such as GPT-4 and GPT-5 or Model A and Model B never falsely merge. Acronym linking ensures that Knowledge Graph (KG) and Natural Language Processing (NLP) unify their abbreviations into a single canonical entity.
+
+## Community Structure and Interactive Visual Exploration
+Once entities and syntactic relationships are resolved into an in-memory graph store, community detection reveals thematic structure across long documents. Graphology implements the Louvain modularity algorithm in JavaScript, grouping densely connected concepts into readable topical clusters.
+
+In the browser, D3 renders force-directed, clustered radial, concentric centrality, and hierarchical layouts using crisp interactive SVG. Running extraction and clustering inside a dedicated Web Worker ensures that documents containing thousands of words process smoothly without blocking user interaction. Visitors can zoom, pan, drag nodes, inspect verbatim source excerpts, filter by category or relationship type, and export portable snapshots in SelfGraph Facts JSON, GraphML, Mermaid, Graphviz DOT, or Obsidian Markdown bundles.

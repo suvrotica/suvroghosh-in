@@ -13149,6 +13149,33 @@
       "sourceHash": "7bee876c0f2d42c5d15f143bef840f333c4030a9765a0fee137f5e995c54bf6b",
       "width": 1200
     },
+    "static/images/visualizations/knowledge-graph/social.png": {
+      "format": "PNG",
+      "height": 630,
+      "lossless": true,
+      "optimized": false,
+      "optimizerVersion": "2026-07-18.1",
+      "originalHeight": 630,
+      "originalWidth": 1200,
+      "outputBytes": 155911,
+      "outputHash": "68346f1d0d945da935c4634a08885d5601bfb51ad3ee086f9a5188a325749686",
+      "resized": false,
+      "sourceBytes": 155911,
+      "sourceHash": "68346f1d0d945da935c4634a08885d5601bfb51ad3ee086f9a5188a325749686",
+      "width": 1200
+    },
+    "static/images/visualizations/knowledge-graph/social.svg": {
+      "format": "SVG",
+      "height": 630,
+      "optimized": false,
+      "optimizerVersion": "2026-07-18.1",
+      "outputBytes": 5073,
+      "outputHash": "f6f3cd4c90e80cfc141f44ce5e14663684b521cf7eeb8df7529e204f7bb31fd8",
+      "reason": "vector source retained",
+      "sourceBytes": 5073,
+      "sourceHash": "f6f3cd4c90e80cfc141f44ce5e14663684b521cf7eeb8df7529e204f7bb31fd8",
+      "width": 1200
+    },
     "static/images/visualizations/listening-room/social.png": {
       "format": "PNG",
       "height": 651,

@@ -1,0 +1,14 @@
+{
+	"extends": "./tsconfig.json",
+	"include": [
+		".svelte-kit/ambient.d.ts",
+		".svelte-kit/non-ambient.d.ts",
+		"src/app.d.ts",
+		"src/lib/components/visualizations/knowledge-graph/**/*.svelte",
+		"src/lib/visualizations/knowledge-graph/**/*.ts",
+		"src/routes/tools/knowledge-graph/**/*.svelte",
+		"src/routes/tools/knowledge-graph/**/*.ts",
+		"tests/browser/knowledge-graph.spec.ts",
+		"playwright.knowledge-graph.config.ts"
+	]
+}

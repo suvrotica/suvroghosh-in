@@ -119,7 +119,8 @@ export function resolveRouteMotion(
 				second === 'mondrian-studio' ||
 				second === 'pointillism-studio' ||
 				second === 'drip-painting-studio' ||
-				second === 'color-field-studio')) ||
+				second === 'color-field-studio' ||
+				second === 'knowledge-graph')) ||
 		(first === 'blog' && second === 'games') ||
 		(first === 'images' && second === 'sketches') ||
 		(first === 'blog' && second === 'visualizations' && segments.length > 2)

@@ -37,6 +37,7 @@ export default defineConfig({
 			'src/routes/api/uml/**/*.test.ts',
 			'src/routes/viz/uml/**/*.test.ts',
 			'src/lib/visualizations/knowledge-gap-atlas/**/*.test.ts',
+			'src/lib/visualizations/knowledge-graph/**/*.test.ts',
 			'src/lib/visualizations/strange-matter/**/*.test.ts',
 			'src/lib/visualizations/splat-studio/**/*.test.ts',
 			'src/lib/visualizations/mondrian-studio/**/*.test.ts',
@@ -116,6 +117,7 @@ export default defineConfig({
 			reporter: ['text', 'html'],
 			include: [
 				'src/lib/visualizations/knowledge-gap-atlas/**/*.test.ts',
+				'src/lib/visualizations/knowledge-graph/**/*.test.ts',
 				'src/lib/visualizations/prompt-atlas/**/*.test.ts',
 				'src/lib/server/content/post-collections.test.ts',
 				'src/lib/notes/{geometry,history,model,schema,spatial-index,strokes,export}.ts'

@@ -58,6 +58,8 @@
 			page.url.pathname === '/tools/pointillism-studio' ||
 			page.url.pathname === '/tools/drip-painting-studio' ||
 			page.url.pathname === '/tools/color-field-studio' ||
+			page.url.pathname === '/tools/knowledge-graph' ||
+			page.url.pathname === '/tools/knowledge-graph/embed' ||
 			page.url.pathname === '/tools/radio'
 	);
 	let immersiveGameShell = $derived(
@@ -141,12 +143,12 @@
 	{/if}
 </svelte:head>
 
-{#if page.url.pathname !== '/tools/radio'}
+{#if page.url.pathname !== '/tools/radio' && page.url.pathname !== '/tools/knowledge-graph/embed'}
 	<PrivacyConsent
 		compactTrigger={Boolean(
 			rawThoughtLayout || immersiveGameShell || (studioShell && !paintingShell)
 		)}
-		deferNotice={paintingShell}
+		deferNotice={paintingShell || page.url.pathname === '/tools/knowledge-graph'}
 	/>
 {/if}
 

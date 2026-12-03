@@ -5837,6 +5837,20 @@ export const mediaGallery: Record<MediaGalleryTab, MediaGalleryAsset[]> = {
 			"height": 630
 		},
 		{
+			"name": "visualizations/knowledge-graph/social.png",
+			"src": "/images/visualizations/knowledge-graph/social.png",
+			"bytes": 155911,
+			"width": 1200,
+			"height": 630
+		},
+		{
+			"name": "visualizations/knowledge-graph/social.svg",
+			"src": "/images/visualizations/knowledge-graph/social.svg",
+			"bytes": 5073,
+			"width": 1200,
+			"height": 630
+		},
+		{
 			"name": "visualizations/listening-room/social.png",
 			"src": "/images/visualizations/listening-room/social.png",
 			"bytes": 252413,

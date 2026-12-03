@@ -44,6 +44,7 @@ export const handle: Handle = async ({ event, resolve }) => {
 	const isRecorderTool = matchesPath('/tools/recorder');
 	const isRadioTool = matchesPath('/tools/radio');
 	const isRadioApi = matchesPath('/api/radio');
+	const isKnowledgeGraphEmbed = path === '/tools/knowledge-graph/embed';
 	const needsNotesSession = isStudio || isSignIn || isResetPassword || isProtectedNotesApi;
 	if (needsNotesSession) {
 		try {
@@ -91,7 +92,17 @@ export const handle: Handle = async ({ event, resolve }) => {
 				: 'strict-origin-when-cross-origin'
 	);
 	response.headers.set('x-content-type-options', 'nosniff');
-	response.headers.set('x-frame-options', 'DENY');
+	response.headers.set('x-frame-options', isKnowledgeGraphEmbed ? 'SAMEORIGIN' : 'DENY');
+	if (isKnowledgeGraphEmbed) {
+		const csp = response.headers.get('content-security-policy');
+		if (csp) {
+			response.headers.set(
+				'content-security-policy',
+				csp.replace(/frame-ancestors\s+'none'/i, "frame-ancestors 'self'")
+			);
+		}
+		response.headers.set('x-robots-tag', 'noindex, nofollow');
+	}
 	response.headers.set(
 		'permissions-policy',
 		isRecorderTool || isRadioTool

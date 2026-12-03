@@ -18,6 +18,21 @@
 	const messengerUrl = 'https://handwritten-messenger.vercel.app/demo';
 	const apps = $derived([
 		{
+			title: 'SelfGraph Studio — TXT-to-Knowledge-Graph Explorer',
+			description:
+				'Upload or paste any plain-text (.txt) document to extract entities, semantic relationships, and Louvain concept clusters 100% locally in your browser—no API keys or paid services.',
+			href: resolve('/tools/knowledge-graph'),
+			canonicalUrl: `${siteUrl}/tools/knowledge-graph`,
+			companionHref: undefined as string | undefined,
+			thumbnail: '/images/visualizations/knowledge-graph/social.svg',
+			thumbnailAlt:
+				'Dark interactive knowledge graph showing SelfGraph Core, HydraDB, Entity Resolution, Louvain Clusters, and GraphML nodes connected across two glowing communities.',
+			thumbnailHeight: 630,
+			kind: 'Knowledge graph · Browser-local SelfGraph',
+			action: 'Open SelfGraph Studio',
+			external: false
+		},
+		{
 			title: 'COMM-LINK — Handheld Audio Conferencing & Push-to-Talk',
 			description:
 				'Create a private two-person or group audio room, invite friends with a link, sign in with Google, and talk naturally or in walkie-talkie push-to-talk mode.',
