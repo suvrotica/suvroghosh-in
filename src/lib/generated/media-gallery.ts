@@ -4570,6 +4570,13 @@ export const mediaGallery: Record<MediaGalleryTab, MediaGalleryAsset[]> = {
 			"height": 872
 		},
 		{
+			"name": "post-quantum-panic-and-prime-numbers.jpg",
+			"src": "/images/post-quantum-panic-and-prime-numbers.jpg",
+			"bytes": 191373,
+			"width": 1280,
+			"height": 714
+		},
+		{
 			"name": "rain-palimpest.jpg",
 			"src": "/images/rain-palimpest.jpg",
 			"bytes": 211804,

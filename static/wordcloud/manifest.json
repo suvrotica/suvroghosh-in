@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:08:18.219102+00:00",
+  "generatedAt": "2026-12-03T19:02:02.070322+00:00",
   "posts": {
     "2027-a-promising-start": {
       "generatedAt": "2026-11-28T06:06:44.209252+00:00",
@@ -9060,6 +9060,29 @@
         "Often",
         "Power",
         "Donor"
+      ],
+      "wordCount": 130
+    },
+    "post-quantum-panic-and-prime-numbers": {
+      "generatedAt": "2026-12-03T19:02:00.556209+00:00",
+      "generatorVersion": "2026-07-13.1",
+      "output": "static/wordcloud/post-quantum-panic-and-prime-numbers.svg",
+      "source": "src/lib/posts/post-quantum-panic-and-prime-numbers.md",
+      "sourceHash": "cb816b92796e4497a250b888f81612f1fb6714a84eecab8eaca83ad08e8c6f68",
+      "sourceModified": "2026-12-03T18:59:46.142472+00:00",
+      "topWords": [
+        "Every",
+        "Years",
+        "Public",
+        "Mathbf",
+        "Numbers",
+        "Number",
+        "Secret",
+        "Clock",
+        "Three",
+        "Message",
+        "Across",
+        "Prime"
       ],
       "wordCount": 130
     },

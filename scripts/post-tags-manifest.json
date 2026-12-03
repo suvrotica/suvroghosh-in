@@ -18363,6 +18363,36 @@
 				"suvroghosh"
 			],
 			"generatorVersion": "2026-07-22.1"
+		},
+		"src/lib/posts/post-quantum-panic-and-prime-numbers.md": {
+			"bodyHash": "fe12436867319c16089bb700ea1031b7b242b2a174550877e2b8273da4bf1195",
+			"hashVersion": 2,
+			"revisionHash": "68237fdd28940e1996302086e94f34a26dd220215ddc370998991e68e3afa86a",
+			"generatedTags": [
+				"Calcutta",
+				"Kolkata",
+				"suvroghosh",
+				"Cryptography",
+				"Mathematics",
+				"Encryption",
+				"Security",
+				"Quantum",
+				"Algorithms",
+				"Science"
+			],
+			"pinnedTags": [
+				"Calcutta",
+				"Kolkata",
+				"suvroghosh",
+				"Cryptography",
+				"Mathematics",
+				"Encryption",
+				"Security",
+				"Quantum",
+				"Algorithms",
+				"Science"
+			],
+			"generatorVersion": "2026-07-22.1"
 		}
 	},
 	"maxTags": 10

@@ -10384,6 +10384,22 @@
       "sourceHash": "b0d6630a15e06ee4cec1f10670bce1c87ce1e0ea4aec773abe1f5027f4dc9cd7",
       "width": 1600
     },
+    "static/images/post-quantum-panic-and-prime-numbers.jpg": {
+      "format": "JPEG",
+      "height": 714,
+      "optimized": true,
+      "optimizerVersion": "2026-07-18.1",
+      "originalHeight": 714,
+      "originalWidth": 1280,
+      "outputBytes": 191373,
+      "outputHash": "65a34eceb9b538c2e5db7f150db44965e5dd086fc1e4ae9f4e839f6a6451e246",
+      "psnrDb": 37.83,
+      "quality": 76,
+      "resized": false,
+      "sourceBytes": 207291,
+      "sourceHash": "b14ac6a672bc6be7a9abfe5499065a08043e21f49a10ad990853400c73ca7cca",
+      "width": 1280
+    },
     "static/images/rain-palimpest.jpg": {
       "format": "JPEG",
       "height": 895,

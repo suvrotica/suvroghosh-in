@@ -1,0 +1,134 @@
+<svg role="img" aria-label="Prime Numbers and Panic" xmlns="http://www.w3.org/2000/svg" width="1280" height="720"><title>Prime Numbers and Panic</title><desc>Static build-time word cloud generated from the article body.</desc><defs><filter id="wordGlow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="0" stdDeviation="1.6" flood-color="#d8c7a1" flood-opacity="0.18"/></filter></defs><style><![CDATA[text { filter: url(#wordGlow); paint-order: stroke fill; stroke: rgba(16,17,20,.34); stroke-width: .9px; }]]></style>
+<style>text{font-family:'Droid Sans Mono';font-weight:normal;font-style:normal;}</style>
+<rect width="100%" height="100%" style="fill:#101114"></rect>
+<text transform="translate(545,299)" font-size="118" style="fill:#a9b7a3">Every</text>
+<text transform="translate(651,563)" font-size="96" style="fill:#c7d7b5">Years</text>
+<text transform="translate(621,200)" font-size="96" style="fill:#d88988">Public</text>
+<text transform="translate(280,539)" font-size="96" style="fill:#c7d7b5">Mathbf</text>
+<text transform="translate(547,394) rotate(-90)" font-size="89" style="fill:#e0b879">Numbers</text>
+<text transform="translate(614,115)" font-size="89" style="fill:#c49a6c">Number</text>
+<text transform="translate(945,640)" font-size="89" style="fill:#d6a79f">Secret</text>
+<text transform="translate(294,638)" font-size="89" style="fill:#8fb7d0">Clock</text>
+<text transform="translate(257,600) rotate(-90)" font-size="82" style="fill:#8fb7d0">Three</text>
+<text transform="translate(820,479)" font-size="82" style="fill:#c49a6c">Message</text>
+<text transform="translate(183,186)" font-size="82" style="fill:#b6c3dd">Across</text>
+<text transform="translate(936,70)" font-size="74" style="fill:#d9c89e">Prime</text>
+<text transform="translate(9,113)" font-size="74" style="fill:#c49a6c">Divide</text>
+<text transform="translate(602,686)" font-size="74" style="fill:#c49a6c">First</text>
+<text transform="translate(646,400)" font-size="74" style="fill:#d5d2c2">Mathematical</text>
+<text transform="translate(1013,141)" font-size="74" style="fill:#d88988">Key</text>
+<text transform="translate(67,524)" font-size="74" style="fill:#d88988">Phi</text>
+<text transform="translate(126,253)" font-size="74" style="fill:#d88988">Equiv</text>
+<text transform="translate(1033,234)" font-size="74" style="fill:#c49a6c">Pmod</text>
+<text transform="translate(123,330)" font-size="74" style="fill:#9fc9c5">Quantum</text>
+<text transform="translate(905,295)" font-size="66" style="fill:#d6a79f">Dead</text>
+<text transform="translate(279,714)" font-size="66" style="fill:#d88988">Even</text>
+<text transform="translate(328,443)" font-size="66" style="fill:#d6a79f">Nobody</text>
+<text transform="translate(644,462)" font-size="66" style="fill:#8fb7d0">Bank</text>
+<text transform="translate(1257,573) rotate(-90)" font-size="66" style="fill:#b6c3dd">Cryptographic</text>
+<text transform="translate(243,58)" font-size="66" style="fill:#d88988">Locked</text>
+<text transform="translate(101,449) rotate(-90)" font-size="66" style="fill:#d88988">Together</text>
+<text transform="translate(865,711)" font-size="66" style="fill:#d6a79f">Hundred</text>
+<text transform="translate(26,664)" font-size="66" style="fill:#d6a79f">Digits</text>
+<text transform="translate(623,617)" font-size="66" style="fill:#c49a6c">Ashes</text>
+<text transform="translate(21,582)" font-size="66" style="fill:#9fc9c5">Five</text>
+<text transform="translate(916,338)" font-size="51" style="fill:#9fc9c5">Remainder</text>
+<text transform="translate(44,519) rotate(-90)" font-size="51" style="fill:#d9c89e">Scrambled</text>
+<text transform="translate(66,44)" font-size="51" style="fill:#a9b7a3">Human</text>
+<text transform="translate(361,107)" font-size="51" style="fill:#e0b879">Shor</text>
+<text transform="translate(936,534)" font-size="51" style="fill:#e0b879">Grid</text>
+<text transform="translate(613,42)" font-size="44" style="fill:#d9c89e">Arithmetic</text>
+<text transform="translate(1206,508) rotate(-90)" font-size="44" style="fill:#8fb7d0">Little</text>
+<text transform="translate(300,383)" font-size="44" style="fill:#d5d2c2">Doomed</text>
+<text transform="translate(488,318) rotate(-90)" font-size="44" style="fill:#e0b879">Now</text>
+<text transform="translate(1008,574)" font-size="44" style="fill:#d5d2c2">Compute</text>
+<text transform="translate(555,337)" font-size="44" style="fill:#c49a6c">Vercel</text>
+<text transform="translate(584,204) rotate(-90)" font-size="44" style="fill:#d9c89e">Already</text>
+<text transform="translate(1143,702)" font-size="44" style="fill:#d5d2c2">Cheap</text>
+<text transform="translate(444,686)" font-size="44" style="fill:#d88988">Trick</text>
+<text transform="translate(1189,187) rotate(-90)" font-size="44" style="fill:#d6a79f">Classic</text>
+<text transform="translate(713,501)" font-size="44" style="fill:#b6c3dd">Poor</text>
+<text transform="translate(1063,273)" font-size="32" style="fill:#b6c3dd">Actually</text>
+<text transform="translate(945,132)" font-size="32" style="fill:#9fc9c5">RSA</text>
+<text transform="translate(80,707)" font-size="32" style="fill:#d5d2c2">Multiply</text>
+<text transform="translate(571,714)" font-size="32" style="fill:#b6c3dd">Heartbeat</text>
+<text transform="translate(919,232)" font-size="32" style="fill:#8fb7d0">Primes</text>
+<text transform="translate(374,248)" font-size="32" style="fill:#d9c89e">Half</text>
+<text transform="translate(890,651) rotate(-90)" font-size="32" style="fill:#c7d7b5">Read</text>
+<text transform="translate(613,210) rotate(-90)" font-size="32" style="fill:#8fb7d0">Padlock</text>
+<text transform="translate(276,136)" font-size="32" style="fill:#b6c3dd">Exact</text>
+<text transform="translate(1059,528)" font-size="27" style="fill:#d88988">Factoring</text>
+<text transform="translate(824,224)" font-size="27" style="fill:#d6a79f">Euler</text>
+<text transform="translate(714,329)" font-size="27" style="fill:#d5d2c2">Puzzle</text>
+<text transform="translate(76,457)" font-size="27" style="fill:#d88988">Elliptic</text>
+<text transform="translate(1079,427)" font-size="27" style="fill:#d5d2c2">Built</text>
+<text transform="translate(969,168)" font-size="27" style="fill:#b6c3dd">Suddenly</text>
+<text transform="translate(625,223)" font-size="27" style="fill:#c49a6c">Postquantum</text>
+<text transform="translate(383,218)" font-size="27" style="fill:#d9c89e">Math</text>
+<text transform="translate(904,104)" font-size="27" style="fill:#d9c89e">Crack</text>
+<text transform="translate(591,460) rotate(-90)" font-size="27" style="fill:#b6c3dd">Vectors</text>
+<text transform="translate(829,504)" font-size="27" style="fill:#d9c89e">Vector</text>
+<text transform="translate(143,163)" font-size="22" style="fill:#9fc9c5">Sit</text>
+<text transform="translate(392,567)" font-size="22" style="fill:#d88988">Sweating</text>
+<text transform="translate(1196,24)" font-size="22" style="fill:#d5d2c2">Trying</text>
+<text transform="translate(341,270)" font-size="22" style="fill:#c7d7b5">Seventeen</text>
+<text transform="translate(276,661)" font-size="22" style="fill:#d88988">Bureaucratic</text>
+<text transform="translate(392,130)" font-size="22" style="fill:#b6c3dd">Stamp</text>
+<text transform="translate(912,423)" font-size="22" style="fill:#c7d7b5">Indivisible</text>
+<text transform="translate(26,602)" font-size="22" style="fill:#e0b879">Thousand</text>
+<text transform="translate(1028,666)" font-size="22" style="fill:#9fc9c5">Euclid</text>
+<text transform="translate(8,167)" font-size="22" style="fill:#a9b7a3">Text</text>
+<text transform="translate(540,574)" font-size="22" style="fill:#d6a79f">Forever</text>
+<text transform="translate(913,667)" font-size="22" style="fill:#a9b7a3">Treated</text>
+<text transform="translate(123,408)" font-size="22" style="fill:#d5d2c2">Theory</text>
+<text transform="translate(322,448) rotate(-90)" font-size="22" style="fill:#d5d2c2">Yet</text>
+<text transform="translate(7,23)" font-size="22" style="fill:#d6a79f">Many</text>
+<text transform="translate(75,140)" font-size="22" style="fill:#8fb7d0">Lock</text>
+<text transform="translate(704,639)" font-size="22" style="fill:#c49a6c">Door</text>
+<text transform="translate(319,461)" font-size="18" style="fill:#b6c3dd">Intelligence</text>
+<text transform="translate(476,705)" font-size="18" style="fill:#d88988">Frontier</text>
+<text transform="translate(226,608)" font-size="18" style="fill:#d6a79f">Essays</text>
+<text transform="translate(310,560)" font-size="18" style="fill:#8fb7d0">Hands</text>
+<text transform="translate(773,704)" font-size="18" style="fill:#c7d7b5">Plumbing</text>
+<text transform="translate(826,295) rotate(-90)" font-size="18" style="fill:#d88988">Let</text>
+<text transform="translate(187,348)" font-size="18" style="fill:#c7d7b5">Counts</text>
+<text transform="translate(130,369)" font-size="18" style="fill:#c49a6c">Digital</text>
+<text transform="translate(1160,663)" font-size="18" style="fill:#e0b879">Secrets</text>
+<text transform="translate(944,253)" font-size="18" style="fill:#d9c89e">Router</text>
+<text transform="translate(14,219)" font-size="18" style="fill:#e0b879">Time</text>
+<text transform="translate(490,192) rotate(-90)" font-size="18" style="fill:#d9c89e">Browser</text>
+<text transform="translate(123,258) rotate(-90)" font-size="18" style="fill:#d5d2c2">Handshake</text>
+<text transform="translate(797,60)" font-size="18" style="fill:#a9b7a3">Milliseconds</text>
+<text transform="translate(297,450) rotate(-90)" font-size="18" style="fill:#9fc9c5">Open</text>
+<text transform="translate(1071,93)" font-size="18" style="fill:#d6a79f">Earth</text>
+<text transform="translate(102,623)" font-size="18" style="fill:#e0b879">Think</text>
+<text transform="translate(804,349)" font-size="18" style="fill:#d6a79f">Centuries</text>
+<text transform="translate(125,431)" font-size="18" style="fill:#9fc9c5">Meant</text>
+<text transform="translate(876,25)" font-size="18" style="fill:#a9b7a3">Came</text>
+<text transform="translate(1104,294)" font-size="18" style="fill:#8fb7d0">British</text>
+<text transform="translate(282,76)" font-size="18" style="fill:#e0b879">Quietly</text>
+<text transform="translate(275,540) rotate(-90)" font-size="18" style="fill:#9fc9c5">Cryptography</text>
+<text transform="translate(175,206)" font-size="18" style="fill:#c7d7b5">Rivest</text>
+<text transform="translate(812,670)" font-size="18" style="fill:#8fb7d0">Wave</text>
+<text transform="translate(331,350)" font-size="18" style="fill:#d88988">Sphincter</text>
+<text transform="translate(645,485)" font-size="18" style="fill:#d9c89e">Strip</text>
+<text transform="translate(893,630)" font-size="18" style="fill:#c49a6c">Take</text>
+<text transform="translate(940,567)" font-size="18" style="fill:#d88988">Times</text>
+<text transform="translate(278,97)" font-size="18" style="fill:#d6a79f">Product</text>
+<text transform="translate(10,188)" font-size="18" style="fill:#e0b879">Part</text>
+<text transform="translate(577,606)" font-size="18" style="fill:#d5d2c2">Wall</text>
+<text transform="translate(299,206)" font-size="18" style="fill:#d88988">Giant</text>
+<text transform="translate(224,282)" font-size="18" style="fill:#e0b879">Chute</text>
+<text transform="translate(237,683)" font-size="18" style="fill:#9fc9c5">Wait</text>
+<text transform="translate(220,562)" font-size="18" style="fill:#b6c3dd">Knowing</text>
+<text transform="translate(20,663) rotate(-90)" font-size="18" style="fill:#d88988">Textbooks</text>
+<text transform="translate(133,602)" font-size="18" style="fill:#b6c3dd">Swiss</text>
+<text transform="translate(276,393) rotate(-90)" font-size="18" style="fill:#8fb7d0">Blind</text>
+<text transform="translate(1072,23)" font-size="18" style="fill:#d5d2c2">Bathroom</text>
+<text transform="translate(13,688)" font-size="18" style="fill:#e0b879">Wraps</text>
+<text transform="translate(66,528) rotate(-90)" font-size="18" style="fill:#e0b879">Modular</text>
+<text transform="translate(696,61)" font-size="18" style="fill:#b6c3dd">Finite</text>
+<text transform="translate(631,446) rotate(-90)" font-size="18" style="fill:#a9b7a3">Though</text>
+<text transform="translate(852,622) rotate(-90)" font-size="18" style="fill:#c49a6c">Using</text>
+<text transform="translate(385,17)" font-size="18" style="fill:#e0b879">Factors</text>
+</svg>
