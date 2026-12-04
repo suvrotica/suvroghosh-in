@@ -1,0 +1,134 @@
+<svg role="img" aria-label="Fractal Rumination in the Septic Tank" xmlns="http://www.w3.org/2000/svg" width="1280" height="720"><title>Fractal Rumination in the Septic Tank</title><desc>Static build-time word cloud generated from the article body.</desc><defs><filter id="wordGlow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="0" stdDeviation="1.6" flood-color="#d8c7a1" flood-opacity="0.18"/></filter></defs><style><![CDATA[text { filter: url(#wordGlow); paint-order: stroke fill; stroke: rgba(16,17,20,.34); stroke-width: .9px; }]]></style>
+<style>text{font-family:'Droid Sans Mono';font-weight:normal;font-style:normal;}</style>
+<rect width="100%" height="100%" style="fill:#101114"></rect>
+<text transform="translate(210,226)" font-size="118" style="fill:#d88988">Never</text>
+<text transform="translate(1039,675)" font-size="78" style="fill:#d5d2c2">Dark</text>
+<text transform="translate(289,690)" font-size="69" style="fill:#d6a79f">Spiral</text>
+<text transform="translate(632,396)" font-size="69" style="fill:#d5d2c2">Pipe</text>
+<text transform="translate(168,94)" font-size="69" style="fill:#d6a79f">Drill</text>
+<text transform="translate(758,204)" font-size="69" style="fill:#9fc9c5">Bit</text>
+<text transform="translate(225,610)" font-size="69" style="fill:#e0b879">Koch</text>
+<text transform="translate(976,576) rotate(-90)" font-size="69" style="fill:#b6c3dd">Smaller</text>
+<text transform="translate(729,126)" font-size="69" style="fill:#e0b879">Frac</text>
+<text transform="translate(337,530)" font-size="69" style="fill:#a9b7a3">Lives</text>
+<text transform="translate(914,110)" font-size="60" style="fill:#9fc9c5">Perhaps</text>
+<text transform="translate(556,290)" font-size="60" style="fill:#d9c89e">Feelings</text>
+<text transform="translate(188,284)" font-size="60" style="fill:#d5d2c2">Known</text>
+<text transform="translate(274,393)" font-size="60" style="fill:#8fb7d0">Studied</text>
+<text transform="translate(371,55)" font-size="60" style="fill:#c7d7b5">Claustrophobic</text>
+<text transform="translate(170,458)" font-size="60" style="fill:#9fc9c5">Selfflagellated</text>
+<text transform="translate(680,650)" font-size="60" style="fill:#e0b879">Gloom</text>
+<text transform="translate(440,118)" font-size="60" style="fill:#d88988">Darker</text>
+<text transform="translate(768,713)" font-size="60" style="fill:#d9c89e">Dank</text>
+<text transform="translate(498,583)" font-size="60" style="fill:#a9b7a3">Sewer</text>
+<text transform="translate(999,524)" font-size="60" style="fill:#a9b7a3">Man</text>
+<text transform="translate(963,207)" font-size="60" style="fill:#d9c89e">Nothing</text>
+<text transform="translate(1116,456) rotate(-90)" font-size="60" style="fill:#c49a6c">Music</text>
+<text transform="translate(122,339)" font-size="60" style="fill:#d5d2c2">Consolation</text>
+<text transform="translate(746,350)" font-size="60" style="fill:#d5d2c2">Least</text>
+<text transform="translate(683,541)" font-size="60" style="fill:#c49a6c">Upon</text>
+<text transform="translate(16,635)" font-size="60" style="fill:#b6c3dd">Small</text>
+<text transform="translate(624,213)" font-size="60" style="fill:#8fb7d0">Say</text>
+<text transform="translate(112,466) rotate(-90)" font-size="60" style="fill:#b6c3dd">Lorenz</text>
+<text transform="translate(904,269)" font-size="49" style="fill:#d9c89e">Thwarted</text>
+<text transform="translate(874,50)" font-size="49" style="fill:#a9b7a3">Heartbroken</text>
+<text transform="translate(35,514)" font-size="49" style="fill:#a9b7a3">Depressive</text>
+<text transform="translate(48,177)" font-size="49" style="fill:#e0b879">Usual</text>
+<text transform="translate(388,626)" font-size="49" style="fill:#a9b7a3">Suffocated</text>
+<text transform="translate(66,686)" font-size="49" style="fill:#d6a79f">Bengali</text>
+<text transform="translate(1135,519)" font-size="49" style="fill:#d6a79f">Tank</text>
+<text transform="translate(179,135)" font-size="49" style="fill:#d5d2c2">Absolute</text>
+<text transform="translate(550,696)" font-size="49" style="fill:#a9b7a3">Rubbish</text>
+<text transform="translate(1153,333)" font-size="49" style="fill:#e0b879">Long</text>
+<text transform="translate(878,643)" font-size="49" style="fill:#c7d7b5">Night</text>
+<text transform="translate(1050,608)" font-size="49" style="fill:#8fb7d0">Certain</text>
+<text transform="translate(735,458)" font-size="49" style="fill:#e0b879">Read</text>
+<text transform="translate(6,230)" font-size="49" style="fill:#c7d7b5">Gamazda</text>
+<text transform="translate(1053,566)" font-size="49" style="fill:#d6a79f">Matters</text>
+<text transform="translate(1110,151)" font-size="49" style="fill:#a9b7a3">Work</text>
+<text transform="translate(752,590)" font-size="49" style="fill:#b6c3dd">Piano</text>
+<text transform="translate(727,499)" font-size="49" style="fill:#e0b879">Hammers</text>
+<text transform="translate(51,469) rotate(-90)" font-size="49" style="fill:#d5d2c2">Strings</text>
+<text transform="translate(21,115)" font-size="49" style="fill:#b6c3dd">Lie</text>
+<text transform="translate(23,567)" font-size="49" style="fill:#9fc9c5">Turning</text>
+<text transform="translate(948,715)" font-size="48" style="fill:#9fc9c5">Mathematics</text>
+<text transform="translate(1272,267) rotate(-90)" font-size="48" style="fill:#b6c3dd">Snowflake</text>
+<text transform="translate(531,328)" font-size="45" style="fill:#e0b879">Triangle</text>
+<text transform="translate(13,52)" font-size="45" style="fill:#d88988">Side</text>
+<text transform="translate(419,157)" font-size="45" style="fill:#a9b7a3">Perimeter</text>
+<text transform="translate(151,471) rotate(-90)" font-size="45" style="fill:#c7d7b5">Area</text>
+<text transform="translate(901,152)" font-size="45" style="fill:#b6c3dd">Remains</text>
+<text transform="translate(387,262)" font-size="45" style="fill:#e0b879">Spawns</text>
+<text transform="translate(1133,415)" font-size="45" style="fill:#d9c89e">Tends</text>
+<text transform="translate(1035,435) rotate(-90)" font-size="45" style="fill:#c7d7b5">Toward</text>
+<text transform="translate(538,364)" font-size="45" style="fill:#d88988">Log</text>
+<text transform="translate(135,37)" font-size="44" style="fill:#d88988">Somewhere</text>
+<text transform="translate(502,487)" font-size="33" style="fill:#8fb7d0">Bitterness</text>
+<text transform="translate(1068,466) rotate(-90)" font-size="33" style="fill:#9fc9c5">Intact</text>
+<text transform="translate(1123,447)" font-size="33" style="fill:#9fc9c5">Always</text>
+<text transform="translate(936,600)" font-size="33" style="fill:#d88988">Time</text>
+<text transform="translate(725,238)" font-size="33" style="fill:#c7d7b5">Survive</text>
+<text transform="translate(539,522)" font-size="33" style="fill:#a9b7a3">Tongues</text>
+<text transform="translate(833,534)" font-size="33" style="fill:#e0b879">Next</text>
+<text transform="translate(1121,367)" font-size="25" style="fill:#d5d2c2">Trajectory</text>
+<text transform="translate(387,565)" font-size="25" style="fill:#c7d7b5">Strange</text>
+<text transform="translate(1039,71)" font-size="25" style="fill:#c49a6c">Attractor</text>
+<text transform="translate(138,98) rotate(-90)" font-size="25" style="fill:#d9c89e">Yet</text>
+<text transform="translate(164,364)" font-size="25" style="fill:#b6c3dd">System</text>
+<text transform="translate(882,206)" font-size="25" style="fill:#a9b7a3">Qquad</text>
+<text transform="translate(561,397)" font-size="18" style="fill:#d5d2c2">Feel</text>
+<text transform="translate(672,581)" font-size="18" style="fill:#d88988">Torn</text>
+<text transform="translate(969,232)" font-size="18" style="fill:#e0b879">Wintry</text>
+<text transform="translate(372,515) rotate(-90)" font-size="18" style="fill:#a9b7a3">Sort</text>
+<text transform="translate(1068,225)" font-size="18" style="fill:#d88988">Turd</text>
+<text transform="translate(983,549)" font-size="18" style="fill:#d6a79f">Making</text>
+<text transform="translate(1195,116) rotate(-90)" font-size="18" style="fill:#d6a79f">Death</text>
+<text transform="translate(189,395)" font-size="18" style="fill:#d6a79f">Spirals</text>
+<text transform="translate(1158,283)" font-size="18" style="fill:#c49a6c">Inky</text>
+<text transform="translate(653,124)" font-size="18" style="fill:#d6a79f">Smelly</text>
+<text transform="translate(587,235)" font-size="18" style="fill:#c7d7b5">Septic</text>
+<text transform="translate(907,467) rotate(-90)" font-size="18" style="fill:#8fb7d0">Prevailing</text>
+<text transform="translate(1052,321) rotate(-90)" font-size="18" style="fill:#c49a6c">Rustic</text>
+<text transform="translate(1270,563) rotate(-90)" font-size="18" style="fill:#9fc9c5">Backwaters</text>
+<text transform="translate(571,714)" font-size="18" style="fill:#d5d2c2">Anachronistic</text>
+<text transform="translate(1037,657) rotate(-90)" font-size="18" style="fill:#d6a79f">Hell</text>
+<text transform="translate(412,647)" font-size="18" style="fill:#d5d2c2">Hole</text>
+<text transform="translate(561,650)" font-size="18" style="fill:#d5d2c2">Sentence</text>
+<text transform="translate(1171,535)" font-size="18" style="fill:#9fc9c5">Deserve</text>
+<text transform="translate(358,708)" font-size="18" style="fill:#c49a6c">Catalogued</text>
+<text transform="translate(258,631)" font-size="18" style="fill:#d88988">Taxonomised</text>
+<text transform="translate(874,303)" font-size="18" style="fill:#d5d2c2">Given</text>
+<text transform="translate(116,128)" font-size="18" style="fill:#d88988">Latin</text>
+<text transform="translate(259,552)" font-size="18" style="fill:#c49a6c">Binomials</text>
+<text transform="translate(569,189)" font-size="18" style="fill:#c7d7b5">Men</text>
+<text transform="translate(800,404)" font-size="18" style="fill:#8fb7d0">Beards</text>
+<text transform="translate(1074,472)" font-size="18" style="fill:#d5d2c2">Spiralled</text>
+<text transform="translate(457,301)" font-size="18" style="fill:#9fc9c5">Whole</text>
+<text transform="translate(135,715)" font-size="18" style="fill:#b6c3dd">Literature</text>
+<text transform="translate(965,71)" font-size="18" style="fill:#d5d2c2">Fat</text>
+<text transform="translate(1233,271) rotate(-90)" font-size="18" style="fill:#8fb7d0">Textbooks</text>
+<text transform="translate(672,163)" font-size="18" style="fill:#a9b7a3">History</text>
+<text transform="translate(994,467) rotate(-90)" font-size="18" style="fill:#e0b879">Fumbling</text>
+<text transform="translate(203,642)" font-size="18" style="fill:#d9c89e">Mind</text>
+<text transform="translate(1228,102) rotate(-90)" font-size="18" style="fill:#d5d2c2">Hidden</text>
+<text transform="translate(830,552)" font-size="18" style="fill:#d88988">Behind</text>
+<text transform="translate(83,250)" font-size="18" style="fill:#8fb7d0">Anhedonia</text>
+<text transform="translate(780,73)" font-size="18" style="fill:#e0b879">Psychomotor</text>
+<text transform="translate(761,144)" font-size="18" style="fill:#c49a6c">Retardation</text>
+<text transform="translate(531,206)" font-size="18" style="fill:#d6a79f">Require</text>
+<text transform="translate(796,385)" font-size="18" style="fill:#d6a79f">Muscular</text>
+<text transform="translate(894,177)" font-size="18" style="fill:#d5d2c2">Effort</text>
+<text transform="translate(433,17)" font-size="18" style="fill:#d6a79f">Pronounce</text>
+<text transform="translate(327,152)" font-size="18" style="fill:#d6a79f">Though</text>
+<text transform="translate(16,696)" font-size="18" style="fill:#c7d7b5">Jaw</text>
+<text transform="translate(44,586)" font-size="18" style="fill:#d5d2c2">Penance</text>
+<text transform="translate(488,712)" font-size="18" style="fill:#c7d7b5">Brain</text>
+<text transform="translate(76,197)" font-size="18" style="fill:#d88988">Failure</text>
+<text transform="translate(17,68)" font-size="18" style="fill:#9fc9c5">Worst</text>
+<text transform="translate(596,80)" font-size="18" style="fill:#c49a6c">Part</text>
+<text transform="translate(61,708)" font-size="18" style="fill:#9fc9c5">Report</text>
+<text transform="translate(756,608)" font-size="18" style="fill:#a9b7a3">Authority</text>
+<text transform="translate(69,438) rotate(-90)" font-size="18" style="fill:#a9b7a3">Inspected</text>
+<text transform="translate(392,90)" font-size="18" style="fill:#d6a79f">Ends</text>
+<text transform="translate(940,672)" font-size="18" style="fill:#d5d2c2">Knowing</text>
+</svg>

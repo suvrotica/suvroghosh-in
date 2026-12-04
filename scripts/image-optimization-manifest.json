@@ -9628,6 +9628,22 @@
       "sourceHash": "15db8b70c83141535a8b66b65d6caf1268c7203a3c86a1063c1ab9017dc3cde5",
       "width": 360
     },
+    "static/images/fractal-rumination-in-the-septic-tank.jpg": {
+      "format": "JPEG",
+      "height": 714,
+      "optimized": true,
+      "optimizerVersion": "2026-07-18.1",
+      "originalHeight": 714,
+      "originalWidth": 1280,
+      "outputBytes": 252525,
+      "outputHash": "52c27542c71c3e28b454913110f0064848b8dcab7e413de4c2e3ae87c943407a",
+      "psnrDb": 37.8,
+      "quality": 86,
+      "resized": false,
+      "sourceBytes": 331643,
+      "sourceHash": "ae363c1072f4aaad51392628bbff98a329a3d7cecc5b7f11ade63a115c40a2bf",
+      "width": 1280
+    },
     "static/images/free-energy-perpetual-motion.jpg": {
       "format": "JPEG",
       "height": 900,

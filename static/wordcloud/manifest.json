@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:02:02.070322+00:00",
+  "generatedAt": "2026-12-04T18:34:52.993859+00:00",
   "posts": {
     "2027-a-promising-start": {
       "generatedAt": "2026-11-28T06:06:44.209252+00:00",
@@ -4828,6 +4828,29 @@
         "Little",
         "Enters",
         "Ruler"
+      ],
+      "wordCount": 130
+    },
+    "fractal-rumination-in-the-septic-tank": {
+      "generatedAt": "2026-12-04T18:34:52.203735+00:00",
+      "generatorVersion": "2026-07-13.1",
+      "output": "static/wordcloud/fractal-rumination-in-the-septic-tank.svg",
+      "source": "src/lib/posts/fractal-rumination-in-the-septic-tank.md",
+      "sourceHash": "0ec69de330efce51f1df1f2e6bcecf3989adc6c4095e3917e545771dd49c8f33",
+      "sourceModified": "2026-12-04T18:34:12.936103+00:00",
+      "topWords": [
+        "Never",
+        "Dark",
+        "Spiral",
+        "Pipe",
+        "Drill",
+        "Bit",
+        "Koch",
+        "Smaller",
+        "Frac",
+        "Lives",
+        "Perhaps",
+        "Feelings"
       ],
       "wordCount": 130
     },

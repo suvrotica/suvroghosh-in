@@ -18393,6 +18393,36 @@
 				"Science"
 			],
 			"generatorVersion": "2026-07-22.1"
+		},
+		"src/lib/posts/fractal-rumination-in-the-septic-tank.md": {
+			"bodyHash": "df09ee02e84e4138bfe621c904155a5d631cb24fecd3baff5e4beecac5abe083",
+			"hashVersion": 2,
+			"revisionHash": "5cf6e0a6020f9a531b8d828af740d9a18fb9999515ea10e6426de1ace0255e08",
+			"generatedTags": [
+				"Depression",
+				"Bipolar",
+				"Rumination",
+				"Insomnia",
+				"Calcutta",
+				"Kolkata",
+				"SuvroGhosh",
+				"Satire",
+				"Mental Health",
+				"Fractals"
+			],
+			"pinnedTags": [
+				"Depression",
+				"Bipolar",
+				"Rumination",
+				"Insomnia",
+				"Calcutta",
+				"Kolkata",
+				"SuvroGhosh",
+				"Satire",
+				"Mental Health",
+				"Fractals"
+			],
+			"generatorVersion": "2026-07-22.1"
 		}
 	},
 	"maxTags": 10

@@ -3779,6 +3779,13 @@ export const mediaGallery: Record<MediaGalleryTab, MediaGalleryAsset[]> = {
 			"height": 220
 		},
 		{
+			"name": "fractal-rumination-in-the-septic-tank.jpg",
+			"src": "/images/fractal-rumination-in-the-septic-tank.jpg",
+			"bytes": 252525,
+			"width": 1280,
+			"height": 714
+		},
+		{
 			"name": "free-energy-perpetual-motion.jpg",
 			"src": "/images/free-energy-perpetual-motion.jpg",
 			"bytes": 432082,
