@@ -8935,6 +8935,22 @@
       "sourceHash": "9f8ecdb552612c70a9845e12e9f8ea0a5757daa8276b4248b08709275f65bdc3",
       "width": 1024
     },
+    "static/images/december-10-forever.jpg": {
+      "format": "JPEG",
+      "height": 1280,
+      "optimized": true,
+      "optimizerVersion": "2026-07-18.1",
+      "originalHeight": 1280,
+      "originalWidth": 853,
+      "outputBytes": 129907,
+      "outputHash": "ef6e2e24680d4a90df0f9a1cc7d727417a698a027b0f3fdaa4cc90db6ed588c7",
+      "psnrDb": 45.97,
+      "quality": 76,
+      "resized": false,
+      "sourceBytes": 131045,
+      "sourceHash": "37f189c6c8c988e3195ec2a49ed4506824b54cce9f70191d27a90d3b4333fb66",
+      "width": 853
+    },
     "static/images/depression-akvan-cyclone.jpg": {
       "format": "JPEG",
       "height": 714,

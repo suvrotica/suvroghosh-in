@@ -18423,6 +18423,36 @@
 				"Fractals"
 			],
 			"generatorVersion": "2026-07-22.1"
+		},
+		"src/lib/posts/december-10-forever.md": {
+			"bodyHash": "a28eced0d48d5e865030fe2c70fba14e04840459311eb2c5628874d06686681d",
+			"hashVersion": 2,
+			"revisionHash": "e92ad60e1e84f3baf179687d7a4d9fcd0f979b993a869e38f8541f1d265d273b",
+			"generatedTags": [
+				"Marriage",
+				"Anniversary",
+				"Personal",
+				"Monogamy",
+				"Bipolar",
+				"Calcutta",
+				"Bengali",
+				"Relationships",
+				"Evolution",
+				"Memory"
+			],
+			"pinnedTags": [
+				"Marriage",
+				"Anniversary",
+				"Personal",
+				"Monogamy",
+				"Bipolar",
+				"Calcutta",
+				"Bengali",
+				"Relationships",
+				"Evolution",
+				"Memory"
+			],
+			"generatorVersion": "2026-07-22.1"
 		}
 	},
 	"maxTags": 10

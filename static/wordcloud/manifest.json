@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:34:52.993859+00:00",
+  "generatedAt": "2026-12-10T06:47:32.874765+00:00",
   "posts": {
     "2027-a-promising-start": {
       "generatedAt": "2026-11-28T06:06:44.209252+00:00",
@@ -3471,6 +3471,29 @@
         "Different",
         "Source",
         "Healthcare"
+      ],
+      "wordCount": 130
+    },
+    "december-10-forever": {
+      "generatedAt": "2026-12-10T06:47:29.315352+00:00",
+      "generatorVersion": "2026-07-13.1",
+      "output": "static/wordcloud/december-10-forever.svg",
+      "source": "src/lib/posts/december-10-forever.md",
+      "sourceHash": "6b342b8115bfd56e0da1f436d0e24c7196cd7a48a5a2371913b9905e16faa7d5",
+      "sourceModified": "2026-12-10T06:46:20.696091+00:00",
+      "topWords": [
+        "Marriage",
+        "Think",
+        "Don",
+        "Frame",
+        "Even",
+        "Social",
+        "Say",
+        "Happily",
+        "Time",
+        "Sort",
+        "World",
+        "Date"
       ],
       "wordCount": 130
     },

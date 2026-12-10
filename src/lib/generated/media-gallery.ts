@@ -3471,6 +3471,13 @@ export const mediaGallery: Record<MediaGalleryTab, MediaGalleryAsset[]> = {
 			"height": 576
 		},
 		{
+			"name": "december-10-forever.jpg",
+			"src": "/images/december-10-forever.jpg",
+			"bytes": 129907,
+			"width": 853,
+			"height": 1280
+		},
+		{
 			"name": "depression-akvan-cyclone.jpg",
 			"src": "/images/depression-akvan-cyclone.jpg",
 			"bytes": 185616,
