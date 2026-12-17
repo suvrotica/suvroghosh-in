@@ -25,9 +25,9 @@
   },
   "checkpoint": {
     "releaseId": 419440880,
-    "assetId": 888572589,
-    "name": "narration-checkpoint-v1-36d86df6837a70e14e03d712356e0ea11f6bb19cd3cd9538d5e77d6fad0bab3d.bin",
-    "sha256": "36d86df6837a70e14e03d712356e0ea11f6bb19cd3cd9538d5e77d6fad0bab3d",
+    "assetId": 896485671,
+    "name": "narration-checkpoint-v1-a7b6337d016ef3a3923a14bb0166b1024a04da480339aa5cad847b2d5a80dec6.bin",
+    "sha256": "a7b6337d016ef3a3923a14bb0166b1024a04da480339aa5cad847b2d5a80dec6",
     "bytes": 332187280
   },
   "publication": {
@@ -38,5 +38,5 @@
     ],
     "status": "verified"
   },
-  "updatedAt": "2026-12-17T15:33:14.695Z"
+  "updatedAt": "2026-12-17T15:34:14.939Z"
 }
