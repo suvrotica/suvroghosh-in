@@ -12,11 +12,11 @@
   },
   "quota": {
     "version": 1,
-    "day": "2026-12-28",
-    "used": 2,
+    "day": "2026-12-29",
+    "used": 1,
     "createdAt": 1792574524292,
-    "updatedAt": 1798486615829,
-    "lastRequestAt": 1798486615829,
+    "updatedAt": 1798563381280,
+    "lastRequestAt": 1798563381280,
     "blockedUntil": 0,
     "initialUsage": {
       "day": "2026-10-21",
@@ -38,5 +38,5 @@
     ],
     "status": "verified"
   },
-  "updatedAt": "2026-12-28T19:36:55.830Z"
+  "updatedAt": "2026-12-29T16:56:21.282Z"
 }
